@@ -2,9 +2,9 @@ Please help break bad dependencies for kubectl.
 
 Background: see [odd-kubectl-deps] and [kubectl isolation proposal]
 
-|                             library |    who    |    PR     |        notes            |
-|-------------------------------------|-----------|----------:|-------------------------|
-| pkg/api/validation                  | monopole  | [#46317]  | awaiting approval |
+|                             library |    who    |     PR     |        notes            |
+|:------------------------------------|-----------|:----------:|:------------------------|
+| pkg/api/validation                  | monopole  |  [#46317]  | awaiting approval |
 
 
 
