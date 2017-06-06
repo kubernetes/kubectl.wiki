@@ -1,0 +1,11 @@
+Please help break bad dependencies for kubectl
+
+See 
+
+<iframe src="https://docs.google.com/a/google.com/document/d/1ZtbE6xZwSbz2sqQVW-chST2atLSZBbpXWxwauPjMfUk/pub?embedded=true"></iframe>
+
+See https://github.com/kubernetes/community/pull/598
+
+| hey | ho |
+|--|--|
+| aa  | assa |
