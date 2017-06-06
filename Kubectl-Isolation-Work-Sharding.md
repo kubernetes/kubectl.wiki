@@ -14,6 +14,7 @@ Add your name in the `who` column for what you are working on
 
 |                             library |    who    |     PR     |        notes            |
 |:------------------------------------|-----------|:----------:|:------------------------|
+| pkg/api/helper  | monopole | [#46139] | done |
 |pkg/api/validation                  | monopole  |  [#46317]  | awaiting approval |
 |pkg/capabilities| | | | 
 |pkg/features| | | | 
