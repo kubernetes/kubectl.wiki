@@ -2,34 +2,73 @@ Please help break bad dependencies for kubectl.
 
 Background: see [odd-kubectl-deps] and [kubectl isolation proposal]
 
-# Kubectl Libraries
+# General libraries
 
 |                             library |    who    |     PR     |        notes            |
 |:------------------------------------|-----------|:----------:|:------------------------|
 |pkg/api/validation                  | monopole  |  [#46317]  | awaiting approval |
-|pkg/version                  | pwittrock  |    | committed locally|
 |pkg/capabilities| | | | 
+|pkg/features| | | | 
+|pkg/fieldpath| | | | 
+|pkg/generated| | | | 
+|pkg/printers| | | | 
+|pkg/printers/internalversion| | | | 
+|pkg/util| | | | 
+|pkg/util/crlf| | | | 
+|pkg/util/exec| | | | 
+|pkg/util/hash| | | | 
+|pkg/util/i18n| | | | 
+|pkg/util/interrupt| | | | 
+|pkg/util/labels| | | | 
+|pkg/util/logs| | | | 
+|pkg/util/metrics| | | | 
+|pkg/util/mount| | | | 
+|pkg/util/net/sets| | | | 
+|pkg/util/node| | | | 
+|pkg/util/parsers| | | | 
+|pkg/util/slice| | | | 
+|pkg/util/taints| | | | 
+|pkg/util/term| | | | 
+|pkg/version                  | pwittrock  |    | committed locally|
+|pkg/version/prometheus| | | | 
 
-# Other kubeadm / federation
+# Client libraries
 
 |                             library |    who    |     PR     |        notes            |
 |:------------------------------------|-----------|:----------:|:------------------------|
-|cmd/kubeadm/app/apis/kubeadm| | | | 
-|federation/apis/federation| | | | 
-|federation/apis/federation/install| | | | 
-|federation/apis/federation/v1beta1| | | | 
+|pkg/client/leaderelection/resourcelock| | | | 
+|pkg/client/listers/apps/v1beta1| | | | 
+|pkg/client/listers/core/v1| | | | 
+|pkg/client/listers/extensions/v1beta1| | | | 
+|pkg/client/metrics| | | | 
+|pkg/client/metrics/prometheus| | | | 
+|pkg/client/retry| | | | 
+|pkg/client/unversioned| | | | 
 
-# Federation generated clients
+
+# Kubernetes API type utilities
 
 |                             library |    who    |     PR     |        notes            |
 |:------------------------------------|-----------|:----------:|:------------------------|
-|federation/client/clientset_generated/federation_internalclientset| | | | 
-|federation/client/clientset_generated/federation_internalclientset/scheme| | | | 
-|federation/client/clientset_generated/federation_internalclientset/typed/autoscaling/internalversion| | | | 
-|federation/client/clientset_generated/federation_internalclientset/typed/batch/internalversion| | | | 
-|federation/client/clientset_generated/federation_internalclientset/typed/core/internalversion| | | | 
-|federation/client/clientset_generated/federation_internalclientset/typed/extensions/internalversion| | | | 
-|federation/client/clientset_generated/federation_internalclientset/typed/federation/internalversion| | | | 
+|pkg/controller| | | | 
+|pkg/controller/daemon| | | | 
+|pkg/controller/daemon/util| | | | 
+|pkg/controller/deployment/util| | | | 
+|pkg/credentialprovider| | | | 
+|pkg/kubelet/apis| | | | 
+|pkg/kubelet/qos| | | | 
+|pkg/kubelet/types| | | | 
+|pkg/master/ports| | | | 
+|pkg/registry/rbac/validation| | | | 
+|pkg/security/apparmor| | | | 
+|pkg/serviceaccount| | | | 
+|pkg/volume/util| | | | 
+|plugin/pkg/scheduler/algorithm| | | | 
+|plugin/pkg/scheduler/algorithm/predicates| | | | 
+|plugin/pkg/scheduler/algorithm/priorities/util| | | | 
+|plugin/pkg/scheduler/api| | | | 
+|plugin/pkg/scheduler/schedulercache| | | | 
+|plugin/pkg/scheduler/util| | | |
 
 # Kubernetes API types and utilities
 
@@ -99,7 +138,36 @@ Background: see [odd-kubectl-deps] and [kubectl isolation proposal]
 |pkg/apis/storage/install| | | | 
 |pkg/apis/storage/util| | | | 
 |pkg/apis/storage/v1| | | | 
-pkg/apis/storage/v1beta1| | | | 
+|pkg/apis/storage/v1beta1| | | | 
+
+# Kubeadm
+
+|                             library |    who    |     PR     |        notes            |
+|:------------------------------------|-----------|:----------:|:------------------------|
+|cmd/kubeadm/app/apis/kubeadm| | | | 
+|federation/apis/federation| | | | 
+|federation/apis/federation/install| | | | 
+|federation/apis/federation/v1beta1| | | | 
+
+# Federation libraries
+
+|                             library |    who    |     PR     |        notes            |
+|:------------------------------------|-----------|:----------:|:------------------------|
+|federation/apis/federation| | | | 
+|federation/apis/federation/install| | | | 
+|federation/apis/federation/v1beta1| | | | 
+
+# Federation generated
+
+|                             library |    who    |     PR     |        notes            |
+|:------------------------------------|-----------|:----------:|:------------------------|
+|federation/client/clientset_generated/federation_internalclientset| | | | 
+|federation/client/clientset_generated/federation_internalclientset/scheme| | | | 
+|federation/client/clientset_generated/federation_internalclientset/typed/autoscaling/internalversion| | | | 
+|federation/client/clientset_generated/federation_internalclientset/typed/batch/internalversion| | | | 
+|federation/client/clientset_generated/federation_internalclientset/typed/core/internalversion| | | | 
+|federation/client/clientset_generated/federation_internalclientset/typed/extensions/internalversion| | | | 
+|federation/client/clientset_generated/federation_internalclientset/typed/federation/internalversion| | | | 
 
 # Kubernetes API generated clients
 
@@ -147,57 +215,6 @@ pkg/apis/storage/v1beta1| | | |
 |pkg/client/informers/informers_generated/externalversions/core/v1| | | | 
 |pkg/client/informers/informers_generated/externalversions/extensions/v1beta1| | | | 
 |pkg/client/informers/informers_generated/externalversions/internalinterfaces| | | | 
-|pkg/client/leaderelection/resourcelock| | | | 
-|pkg/client/listers/apps/v1beta1| | | | 
-|pkg/client/listers/core/v1| | | | 
-|pkg/client/listers/extensions/v1beta1| | | | 
-|pkg/client/metrics| | | | 
-|pkg/client/metrics/prometheus| | | | 
-|pkg/client/retry| | | | 
-|pkg/client/unversioned| | | | 
-|pkg/controller| | | | 
-|pkg/controller/daemon| | | | 
-|pkg/controller/daemon/util| | | | 
-|pkg/controller/deployment/util| | | | 
-|pkg/credentialprovider| | | | 
-|pkg/features| | | | 
-|pkg/fieldpath| | | | 
-|pkg/generated| | | | 
-|pkg/kubelet/apis| | | | 
-|pkg/kubelet/qos| | | | 
-|pkg/kubelet/types| | | | 
-|pkg/master/ports| | | | 
-|pkg/printers| | | | 
-|pkg/printers/internalversion| | | | 
-|pkg/registry/rbac/validation| | | | 
-|pkg/security/apparmor| | | | 
-|pkg/serviceaccount| | | | 
-|pkg/util| | | | 
-|pkg/util/crlf| | | | 
-|pkg/util/exec| | | | 
-|pkg/util/hash| | | | 
-|pkg/util/i18n| | | | 
-|pkg/util/interrupt| | | | 
-|pkg/util/labels| | | | 
-|pkg/util/logs| | | | 
-|pkg/util/metrics| | | | 
-|pkg/util/mount| | | | 
-|pkg/util/net/sets| | | | 
-|pkg/util/node| | | | 
-|pkg/util/parsers| | | | 
-|pkg/util/slice| | | | 
-|pkg/util/taints| | | | 
-|pkg/util/term| | | | 
-|pkg/version| | | | 
-|pkg/version/prometheus| | | | 
-|pkg/volume/util| | | | 
-|plugin/pkg/scheduler/algorithm| | | | 
-|plugin/pkg/scheduler/algorithm/predicates| | | | 
-|plugin/pkg/scheduler/algorithm/priorities/util| | | | 
-|plugin/pkg/scheduler/api| | | | 
-|plugin/pkg/scheduler/schedulercache| | | | 
-|plugin/pkg/scheduler/util| | | | 
-
 
 
 [kubectl isolation proposal]: https://github.com/kubernetes/community/pull/598
