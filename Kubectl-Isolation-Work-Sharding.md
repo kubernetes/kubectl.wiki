@@ -5,6 +5,7 @@ Background: see [odd-kubectl-deps] and [kubectl isolation proposal]
 |                             library |    who    |     PR     |        notes            |
 |:------------------------------------|-----------|:----------:|:------------------------|
 | pkg/api/validation                  | monopole  |  [#46317]  | awaiting approval |
+| pkg/version                  | pwittrock  |    | committed locally|
 
 
 
