@@ -2,6 +2,14 @@ Please help break bad dependencies for kubectl.
 
 Background: see [odd-kubectl-deps] and [kubectl isolation proposal]
 
+To get the list of current dependencies, run the following command:
+
+```sh
+go list -f '{{ join .Deps "\n"}}' k8s.io/kubernetes/cmd/kubectl | grep k8s.io/kubernetes | grep -v kubectl | grep -v vendor
+```
+
+Add your name in the `who` column for what you are working on
+
 # General libraries
 
 |                             library |    who    |     PR     |        notes            |
