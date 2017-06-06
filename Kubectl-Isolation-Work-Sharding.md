@@ -9,7 +9,7 @@ Background: see [odd-kubectl-deps] and [kubectl isolation proposal]
 | pkg/api/validation                  | monopole  |  [#46317]  | awaiting approval |
 | pkg/version                  | pwittrock  |    | committed locally|
 
-# Misc
+# Other kubeadm / federation
 
 |                             library |    who    |     PR     |        notes            |
 |:------------------------------------|-----------|:----------:|:------------------------|
@@ -17,6 +17,11 @@ Background: see [odd-kubectl-deps] and [kubectl isolation proposal]
 |k8s.io/kubernetes/federation/apis/federation| | | | 
 |k8s.io/kubernetes/federation/apis/federation/install| | | | 
 |k8s.io/kubernetes/federation/apis/federation/v1beta1| | | | 
+
+# Federation generated clients
+
+|                             library |    who    |     PR     |        notes            |
+|:------------------------------------|-----------|:----------:|:------------------------|
 |k8s.io/kubernetes/federation/client/clientset_generated/federation_internalclientset| | | | 
 |k8s.io/kubernetes/federation/client/clientset_generated/federation_internalclientset/scheme| | | | 
 |k8s.io/kubernetes/federation/client/clientset_generated/federation_internalclientset/typed/autoscaling/internalversion| | | | 
