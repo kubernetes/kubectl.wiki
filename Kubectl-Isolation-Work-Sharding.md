@@ -2,10 +2,17 @@ Please help break bad dependencies for kubectl.
 
 Background: see [odd-kubectl-deps] and [kubectl isolation proposal]
 
+# Kubectl Libraries
+
 |                             library |    who    |     PR     |        notes            |
 |:------------------------------------|-----------|:----------:|:------------------------|
 | pkg/api/validation                  | monopole  |  [#46317]  | awaiting approval |
 | pkg/version                  | pwittrock  |    | committed locally|
+
+# Misc
+
+|                             library |    who    |     PR     |        notes            |
+|:------------------------------------|-----------|:----------:|:------------------------|
 |k8s.io/kubernetes/cmd/kubeadm/app/apis/kubeadm| | | | 
 |k8s.io/kubernetes/federation/apis/federation| | | | 
 |k8s.io/kubernetes/federation/apis/federation/install| | | | 
@@ -17,6 +24,11 @@ Background: see [odd-kubectl-deps] and [kubectl isolation proposal]
 |k8s.io/kubernetes/federation/client/clientset_generated/federation_internalclientset/typed/core/internalversion| | | | 
 |k8s.io/kubernetes/federation/client/clientset_generated/federation_internalclientset/typed/extensions/internalversion| | | | 
 |k8s.io/kubernetes/federation/client/clientset_generated/federation_internalclientset/typed/federation/internalversion| | | | 
+
+# Kubernetes API types and utilities
+
+|                             library |    who    |     PR     |        notes            |
+|:------------------------------------|-----------|:----------:|:------------------------|
 |k8s.io/kubernetes/pkg/api| | | | 
 |k8s.io/kubernetes/pkg/api/events| | | | 
 |k8s.io/kubernetes/pkg/api/helper| | | | 
