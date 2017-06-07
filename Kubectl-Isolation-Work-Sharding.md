@@ -49,9 +49,6 @@ Add your name in the `who` column for what you are working on
 |                             library |    who    |     PR     |        notes            |
 |:------------------------------------|-----------|:----------:|:------------------------|
 |pkg/client/leaderelection/resourcelock| | | | 
-|pkg/client/listers/apps/v1beta1| | | | 
-|pkg/client/listers/core/v1| | | | 
-|pkg/client/listers/extensions/v1beta1| | | | 
 |pkg/client/metrics| | | | 
 |pkg/client/metrics/prometheus| | | | 
 |pkg/client/retry| | | | 
@@ -151,6 +148,9 @@ Add your name in the `who` column for what you are working on
 |pkg/apis/storage/util| | | | 
 |pkg/apis/storage/v1| | | | 
 |pkg/apis/storage/v1beta1| | | | 
+|pkg/client/listers/apps/v1beta1| | | | 
+|pkg/client/listers/core/v1| | | | 
+|pkg/client/listers/extensions/v1beta1| | | | 
 
 # Kubeadm
 
