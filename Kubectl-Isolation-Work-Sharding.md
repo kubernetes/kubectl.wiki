@@ -59,7 +59,7 @@ Add your name in the `who` column for what you are working on
 
 |                             library |    who    |     PR     |        notes            |
 |:------------------------------------|-----------|:----------:|:------------------------|
-|pkg/controller| | | | 
+|pkg/controller| | | `GetControllerOf` - test `ByLogging`, `ActivePods` | 
 |pkg/controller/daemon| | | `DecodeHistory`| 
 |pkg/controller/daemon/util| | | transitive dep-only| 
 |pkg/controller/deployment/util| | | `GetAllReplicaSets`, `Revision`, `RollbackRevisionNotFound,RollbackTemplateUnchanged,RollbackDone` | 
