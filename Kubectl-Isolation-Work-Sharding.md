@@ -60,9 +60,9 @@ Add your name in the `who` column for what you are working on
 |                             library |    who    |     PR     |        notes            |
 |:------------------------------------|-----------|:----------:|:------------------------|
 |pkg/controller| | | | 
-|pkg/controller/daemon| | | | 
-|pkg/controller/daemon/util| | | | 
-|pkg/controller/deployment/util| | | | 
+|pkg/controller/daemon| | | `DecodeHistory`| 
+|pkg/controller/daemon/util| | | transitive dep-only| 
+|pkg/controller/deployment/util| | | `GetAllReplicaSets`, `Revision`, `RollbackRevisionNotFound,RollbackTemplateUnchanged,RollbackDone` | 
 |pkg/credentialprovider| | | | 
 |pkg/kubelet/apis| | | | 
 |pkg/kubelet/qos| | | | 
