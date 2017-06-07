@@ -59,25 +59,11 @@ Add your name in the `who` column for what you are working on
 
 |                             library |    who    |     PR     |        notes            |
 |:------------------------------------|-----------|:----------:|:------------------------|
-|pkg/controller| | | `GetControllerOf` - test `ByLogging`, `ActivePods` | 
-|pkg/controller/daemon| | | `DecodeHistory`| 
-|pkg/controller/daemon/util| | | transitive dep-only| 
-|pkg/controller/deployment/util| | | `GetAllReplicaSets`, `Revision`, `RollbackRevisionNotFound,RollbackTemplateUnchanged,RollbackDone` | 
-|pkg/credentialprovider| | | | 
-|pkg/kubelet/apis| | | | 
-|pkg/kubelet/qos| | | | 
-|pkg/kubelet/types| | | | 
-|pkg/master/ports| | | | 
-|pkg/registry/rbac/validation| | | | 
-|pkg/security/apparmor| | | | 
-|pkg/serviceaccount| | | | 
-|pkg/volume/util| | | | 
-|plugin/pkg/scheduler/algorithm| | | | 
-|plugin/pkg/scheduler/algorithm/predicates| | | | 
-|plugin/pkg/scheduler/algorithm/priorities/util| | | | 
-|plugin/pkg/scheduler/api| | | | 
-|plugin/pkg/scheduler/schedulercache| | | | 
-|plugin/pkg/scheduler/util| | | |
+|pkg/controller| | | Function: `GetControllerOf` - test `ByLogging`, `ActivePods` | 
+|pkg/controller/daemon| | | Function: `DecodeHistory`| 
+|pkg/controller/deployment/util| | | Function:`GetAllReplicaSets`, `Revision` Annotation: `RollbackRevisionNotFound,RollbackTemplateUnchanged,RollbackDone` | 
+|pkg/credentialprovider| | | Struct: `DockerConfigEntry` | 
+|pkg/kubelet/types| | | Annotation: `ConfigMirrorAnnotationKey` | 
 
 # Kubernetes API types and utilities
 
