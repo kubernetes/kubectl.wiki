@@ -15,7 +15,7 @@ Add your name in the `who` column for what you are working on
 
 # General libraries
 
-|                             library |    who    |     PR     | moved to |        notes            |
+|                             library |    who    |     PR     | destination |        notes            |
 |:------------------------------------|-----------|:----------:|:--------:|:------------------------|
 | pkg/api/helper  | monopole | [#46139] | | done |
 |pkg/api/validation                  | monopole  |  [#46317]  | | awaiting approval |
@@ -46,18 +46,18 @@ Add your name in the `who` column for what you are working on
 
 # Client libraries
 
-|                             library |    who    |     PR     | moved to |        notes            |
+|                             library |    who    |     PR     | destination |        notes            |
 |:------------------------------------|-----------|:----------:|:--------:|:------------------------|
 |pkg/client/leaderelection/resourcelock| | | | |
 |pkg/client/metrics| | | | |
-|pkg/client/metrics/prometheus| | | | |
+|pkg/client/metrics/prometheus| | | | |destination
 |pkg/client/retry| | | | |
 |pkg/client/unversioned| | | | |
 
 
 # Kubernetes API type utilities
 
-|                             library |    who    |     PR     | moved to |       notes            |
+|                             library |    who    |     PR     | destination |       notes            |
 |:------------------------------------|-----------|:----------:|:--------:|:------------------------|
 |pkg/controller| | | | Function: `GetControllerOf` - test `ByLogging`, `ActivePods` | 
 |pkg/controller/daemon| | | | Function: `DecodeHistory`| 
@@ -67,7 +67,7 @@ Add your name in the `who` column for what you are working on
 
 # Kubernetes API types and utilities
 
-|                             library |    who    |     PR     | moved to |        notes            |
+|                             library |    who    |     PR     | destination |        notes            |
 |:------------------------------------|-----------|:----------:|:--------:|:------------------------|
 |pkg/api| | | | |
 |pkg/api/events| | | | |
@@ -140,7 +140,7 @@ Add your name in the `who` column for what you are working on
 
 # Kubeadm
 
-|                             library |    who    |     PR     | moved to |        notes            |
+|                             library |    who    |     PR     | destination |        notes            |
 |:------------------------------------|-----------|:----------:|:--------:|:------------------------|
 |cmd/kubeadm/app/apis/kubeadm| | | | |
 |federation/apis/federation| | | | |
@@ -149,7 +149,7 @@ Add your name in the `who` column for what you are working on
 
 # Federation libraries
 
-|                             library |    who    |     PR     | moved to |        notes            |
+|                             library |    who    |     PR     | destination |        notes            |
 |:------------------------------------|-----------|:----------:|:--------:|:------------------------|
 |federation/apis/federation| | | | |
 |federation/apis/federation/install| | | | |
@@ -157,7 +157,7 @@ Add your name in the `who` column for what you are working on
 
 # Federation generated
 
-|                             library |    who    |     PR     | moved to |        notes            |
+|                             library |    who    |     PR     | destination |        notes            |
 |:------------------------------------|-----------|:----------:|:--------:|:------------------------|
 |federation/client/clientset_generated/federation_internalclientset| | | | |
 |federation/client/clientset_generated/federation_internalclientset/scheme| | | | |
@@ -169,7 +169,7 @@ Add your name in the `who` column for what you are working on
 
 # Kubernetes API generated clients
 
-|                             library |    who    |     PR     | moved to |        notes            |
+|                             library |    who    |     PR     | destination |        notes            |
 |:------------------------------------|-----------|:----------:|:--------:|:------------------------|
 |pkg/client/clientset_generated/clientset| | | | |
 |pkg/client/clientset_generated/clientset/scheme| | | | |
