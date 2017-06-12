@@ -15,8 +15,8 @@ Add your name in the `who` column for what you are working on
 
 # General libraries
 
-|                             library |    who    |     PR     | destination |        notes            |
-|:------------------------------------|-----------|:----------:|:--------:|:------------------------|
+|                             library |    who    |     PR     | destination |  target |        notes         |
+|:------------------------------------|-----------|:----------:|:--------:|:---:|:------------------------|
 | pkg/api/helper  | monopole | [#46139] | | done |
 |pkg/api/validation                  | monopole  |  [#46317]  | | awaiting approval |
 |pkg/capabilities| | | | |
