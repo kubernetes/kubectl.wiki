@@ -13,14 +13,22 @@ go list -f '{{ join .Deps "\n"}}' k8s.io/kubernetes/cmd/kubectl | \
 
 Add your name in the `who` column for what you are working on
 
+target == where is the code going to move to such that the bad dep is broken
+options:
+* kubectl  (eventually new repo)
+* client-go
+* apimachinery
+* MAYBE new k8s util repo (stuff k8s needs but depends on no other k8s repo)
+* MAYBE new basic utility repo (stuff missing from Go) - need to make new repo
+
 # General libraries
 
 |                             library |    who    |     PR     | destination |  target |        notes         |
 |:------------------------------------|-----------|:----------:|:--------:|:---:|:------------------------|
 | pkg/api/helper  | monopole | [#46139] | | done |
 |pkg/api/validation                  | monopole  |  [#46317]  | | awaiting approval |
-|pkg/capabilities| | | | |
-|pkg/features| | | | |
+|pkg/capabilities| | | | | |
+|pkg/features| | | | | |
 |pkg/fieldpath| | | | |
 |pkg/generated| | | | |
 |pkg/printers| | | | |
