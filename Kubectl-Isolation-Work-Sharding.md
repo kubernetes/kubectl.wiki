@@ -16,8 +16,8 @@ Add your name in the `who` column for what you are working on
 destination == where is the code going to move to such that the bad dep is broken
 options:
 * kubectl  (eventually new repo)
-* client-go
-* apimachinery
+* client-go, then later to a new repo
+* apimachinery, then later to a new repo
 * MAYBE new k8s util repo (stuff k8s needs but depends on no other k8s repo)
 * MAYBE new basic utility repo (stuff missing from Go) - need to make new repo
 
