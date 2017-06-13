@@ -11,13 +11,12 @@ go list -f '{{ join .Deps "\n"}}' k8s.io/kubernetes/cmd/kubectl | \
   grep -v vendor
 ```
 
-`who` == who's breaking the bad dep
-`destination` == where is the code going to move to such that the bad dep is broken
-
-options:
-* kubectl  (eventually new repo)
-* client-go, then later to a new repo
-* apimachinery, then later to a new repo
+Put your name in the `who` when you start work.
+For `destination`, use one of these options (_we're working on defining them_):
+* kubectl, i.e. some directory with `kubectl` in its path,
+  that nobody but kubectl depends on.  Eventually moves to new repo.
+* client-go, i.e. under staging - code already intended to be vendored.
+* apimachinery, i.e. under staging - code already intended to be vendored.
 * MAYBE new k8s util repo (stuff k8s needs but depends on no other k8s repo)
 * MAYBE new basic utility repo (stuff missing from Go) - need to make new repo
 
