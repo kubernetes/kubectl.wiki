@@ -58,7 +58,7 @@ For `destination`, use one of these options (_we're working on defining them_):
 |pkg/client/leaderelection/resourcelock| | | | |
 |pkg/client/metrics| | | | |
 |pkg/client/metrics/prometheus| | | | |destination
-|pkg/client/retry| mengqiy | [#47011] | | awaiting review |
+|pkg/client/retry| mengqiy | [#47011](https://github.com/kubernetes/kubernetes/pull/47011) | | awaiting review |
 |pkg/client/unversioned| | | | |
 
 
