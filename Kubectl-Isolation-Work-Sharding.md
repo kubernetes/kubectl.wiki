@@ -11,9 +11,9 @@ go list -f '{{ join .Deps "\n"}}' k8s.io/kubernetes/cmd/kubectl | \
   grep -v vendor
 ```
 
-Add your name in the `who` column for what you are working on
+`who` == who's breaking the bad dep
+`destination` == where is the code going to move to such that the bad dep is broken
 
-destination == where is the code going to move to such that the bad dep is broken
 options:
 * kubectl  (eventually new repo)
 * client-go, then later to a new repo
